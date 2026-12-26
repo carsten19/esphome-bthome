@@ -34,7 +34,7 @@
 
 #ifdef USE_NRF52
 #include <zephyr/kernel.h>
-#include <zephyr/net/buf.h>
+#include <zephyr/net_buf.h>
 #include <zephyr/sys/byteorder.h>
 #include <tinycrypt/ccm_mode.h>
 #include <tinycrypt/constants.h>

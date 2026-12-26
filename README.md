@@ -16,6 +16,9 @@ A custom ESPHome component that broadcasts sensor data using the [BTHome v2](htt
 
 Current release: **[`v0.4.2-nrf52`](https://github.com/carsten19/esphome-bthome/releases/tag/v0.4.2-nrf52)**
 
+> **ESPHome 2026.12:** Only the nRF52 build of this fork works with ESPHome
+> 2026.12.2. The ESP32 sender and receiver do not compile (ESP-IDF 6.1.1).
+
 ## About This Fork
 
 This fork combines the current upstream improvements with the nRF52 fixes that
